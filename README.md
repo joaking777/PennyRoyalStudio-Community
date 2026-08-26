@@ -1,8 +1,8 @@
-# PennyRoyalStudio-Community
+# PennyRoyalAudio-Community
 
-# 👋 Bienvenido a la comunidad de Penyy Royal Studio
+# 👋 Bienvenido a la comunidad de Penny Royal Audio
 
-Este es el rincón donde nos juntamos los que usamos (o queremos usar) **Penyy Royal Studio**, un programa gratuito y de código abierto para grabar y producir música.
+Este es el rincón donde nos juntamos los que usamos (o queremos usar) **Penny Royal Audio**, un programa gratuito y de código abierto para grabar y producir música.
 
 No hace falta saber programar para estar acá. Si probaste el programa, tenés una idea, encontraste algo que no funciona, o simplemente querés preguntar algo, este es tu lugar.
 
@@ -51,4 +51,4 @@ Genial. El desarrollo pasa por el repositorio del programa (el link va a estar a
 
 ---
 
-*Penyy Royal Studio es software libre bajo licencia GNU GPL v3.0. Se puede usar, estudiar, modificar y compartir, siempre.*
+*Penny Royal Audio es software libre bajo licencia GNU GPL v3.0. Se puede usar, estudiar, modificar y compartir, siempre.*
